@@ -1,0 +1,4 @@
+Charter
+Project summary TBD.
+Roles- Garrett Stouffer as Team Leader, Git- , Design- , Development- , Testing- , Deployment- , UI- , Requirements- , Build- .
+Communications- The team will hold meetings over Discord, 2 meetings a week on Mondays and Saturdays, Contacting through email if not attending meetings, decisions made outside of the meetings will be in Discord chat. If no one volunteers for a role the team leader will assign them, Disputes resolved through vote, tie-broken by the team leader.
