@@ -1,7 +1,7 @@
 **Charter**     
 
 ****Project Summary****- TBD.  
-Short-Term Goals:
+Short-Term Goals: Get to know Team Members strengths and weaknesses.
 
 **Roles**- Garrett Stouffer as Team Leader, Git- , Design- , Development- , Testing- , Deployment- , UI- , Requirements- , Build- .   
 
