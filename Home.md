@@ -1,6 +1,6 @@
 **Charter**     
 
-Project summary TBD.  
+****Project Summary****- TBD.  
 
 **Roles**- Garrett Stouffer as Team Leader, Git- , Design- , Development- , Testing- , Deployment- , UI- , Requirements- , Build- .   
 
