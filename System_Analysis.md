@@ -1,3 +1,38 @@
+        | Actor                 | System
+----    |---------------------  |-----------------------------------------
+ 1      | Initiate program      |
+ 2      |                       | Display splash screen/prompt login
+ 3      | Enter Login info      |
+ 4      |                       | Verify Login info, display user's lists
+ 5      | Select list           |
+ 6      |                       | Display list
+ 7      | Select task           |
+ 8      |                       | Display task
+ 9      | Select label          |
+ 10     |                       | Show label options
+ 11     | Select remove label   |
+ 12     |                       | remove label
+ 13     | Click shutdown        |
+ 14     |                       | Save info, logout user, shutdown
+
+        | Actor                         | System
+----    |---------------------          |--------------------------------------
+ 1      | Initiate program              |
+ 2      |                               | Display splash screen/prompt login     
+ 3      | Enter Login info              |
+ 4      |                               | Verify Login info, display user's lists
+ 5      | Select overdue list           |
+ 6      |                               | Display overdue list
+ 7      | Select task                   |
+ 8      |                               | Display task
+ 9      | Select reschdule              |
+ 10     |                               | Display options for reschedule
+ 11     | Select date to reschedule     |
+ 12     |                               | Remove from overdue list, set new due date
+ 13     | Click shutdown                |
+ 14     |                               | Save info, logout user, shutdown
+
+
 | Moving Tasks |    | Actions Performed By Actor |    | Responses From the System                                                |
 |--------------|----|----------------------------|----|--------------------------------------------------------------------------|
 |              |  1 | Presses log in             |    |                                                                          |
