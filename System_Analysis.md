@@ -13,6 +13,7 @@
 |              | 11 | Enter the chosen list      |    |                                                                          |
 |              |    |                            | 12 | Moves the task to the chosen list                                        |
 |              | 13 | Logs out                   |    |                                                                          |
+|              |    |                            | 14 | Returns to login screen                                                  |
 
 | Duplicating a task |    | Actions Performed By Actor    |    | Responses From the System                                                |
 |--------------------|----|-------------------------------|----|--------------------------------------------------------------------------|
@@ -27,3 +28,4 @@
 |                    |  9 | Chooses to duplicate the task |    |                                                                          |
 |                    |    |                               | 10 | Creates a copy of the task in the same list                              |
 |                    | 11 | Logs out                      |    |                                                                          |
+|                    |    |                               | 12 | Returns to log in screen                                                 |
