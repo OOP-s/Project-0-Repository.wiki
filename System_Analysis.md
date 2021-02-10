@@ -64,3 +64,33 @@
 |                    |    |                               | 10 | Creates a copy of the task in the same list                              |
 |                    | 11 | Logs out                      |    |                                                                          |
 |                    |    |                               | 12 | Returns to log in screen                                                 |
+
+| Show Completed Tasks |   | Actions Performed By Actor         |    | Responses From the System                                                |
+|----------------------|---|------------------------------------|----|--------------------------------------------------------------------------|
+|                      | 1 | Presses log in                     |    |                                                                          |
+|                      |   |                                    |  2 | Asks for login info                                                      |
+|                      | 3 | Enters login info                  |    |                                                                          |
+|                      |   |                                    |  4 | Checks login info. If invalid, displays an error and goes back to step 2 |
+|                      | 5 | Picks a list                       |    |                                                                          |
+|                      |   |                                    |  6 | Changes to the chosen list                                               |
+|                      | 7 | Chooses to display completed tasks |    |                                                                          |
+|                      |   |                                    |  8 | Displays Completed Tasks                                                 |
+|                      | 9 | Logs out                           |    |                                                                          |
+|                      |   |                                    | 10 | Returns to login screen                                                  |
+
+| Making a Subtask |    | Actions Performed By Actor       |    | Responses From the System                                                |
+|------------------|----|----------------------------------|----|--------------------------------------------------------------------------|
+|                  |  1 | Presses log in                   |    |                                                                          |
+|                  |    |                                  |  2 | Asks for login info                                                      |
+|                  |  3 | Enters login info                |    |                                                                          |
+|                  |    |                                  |  4 | Checks login info. If invalid, displays an error and goes back to step 2 |
+|                  |  5 | Picks a list                     |    |                                                                          |
+|                  |    |                                  |  6 | Changes to the chosen list                                               |
+|                  |  7 | Chooses a task                   |    |                                                                          |
+|                  |    |                                  |  8 | Opens the selected task                                                  |
+|                  |  9 | Chooses to create a subtask      |    |                                                                          |
+|                  |    |                                  | 10 | Opens the subtask creation menu                                          |
+|                  | 11 | Enters the subtask creation info |    |                                                                          |
+|                  |    |                                  | 12 | Creates the subtask                                                      |
+|                  | 13 | Logs out                         |    |                                                                          |
+|                  |    |                                  | 14 | Returns to login screen                                                  |
