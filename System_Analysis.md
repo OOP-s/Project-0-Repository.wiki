@@ -95,23 +95,68 @@
 |                  | 13 | Logs out                         |    |                                                                          |
 |                  |    |                                  | 14 |
 
-| Adding a Task |    | Actions Preformed by Actor:      |    | Responses from the System:                                                                      |  |
-|---------------|----|----------------------------------|----|-------------------------------------------------------------------------------------------------|--|
-|               | 1  | Press Log in                     |    |                                                                                                 |  |
-|               |    |                                  | 2  | Asks for Login Info                                                                             |  |
-|               | 3  | Enters Login Info                |    |                                                                                                 |  |
-|               |    |                                  | 4  | Verifies Login Info, if invalid displays error and goes back to step 2, otherwise display lists |  |
-|               | 5  | Selects List to create a task in |    |                                                                                                 |  |
-|               |    |                                  | 6  | Changes to chosen list                                                                          |  |
-|               | 7  | Press Add New Task               |    |                                                                                                 |  |
-|               |    |                                  | 8  | Asks for Title                                                                                  |  |
-|               | 9  | Enters Title                     |    |                                                                                                 |  |
-|               |    |                                  | 10 | Asks for Description                                                                            |  |
-|               | 11 | Enters Description               |    |                                                                                                 |  |
-|               |    |                                  | 12 | Asks for labels                                                                                 |  |
-|               | 13 | Enters Labels                    |    |                                                                                                 |  |
-|               |    |                                  | 14 | Sets Priority of task to Low                                                                    |  |
-|               |    |                                  | 15 | Sets due date to Today                                                                          |  |
-|               |    |                                  | 16 | Creates and displays Task                                                                       |  |
-|               | 17 | Logs out                         |    |                                                                                                 |  |
-|               |    |                                  | 18 | Returns to Login Screen                                                                         |  |
+| Adding a Task |    | Actions Preformed by Actor:      |    | Responses from the System:                                                                      |
+|---------------|----|----------------------------------|----|-------------------------------------------------------------------------------------------------|
+|               | 1  | Press Log in                     |    |                                                                                                 |
+|               |    |                                  | 2  | Asks for Login Info                                                                             |  
+|               | 3  | Enters Login Info                |    |                                                                                                 |  
+|               |    |                                  | 4  | Verifies Login Info, if invalid displays error and goes back to step 2, otherwise display lists |  
+|               | 5  | Selects List to create a task in |    |                                                                                                 |  
+|               |    |                                  | 6  | Changes to chosen list                                                                          |  
+|               | 7  | Press Add New Task               |    |                                                                                                 |  
+|               |    |                                  | 8  | Asks for Title                                                                                  |  
+|               | 9  | Enters Title                     |    |                                                                                                 |  
+|               |    |                                  | 10 | Asks for Description                                                                            |  
+|               | 11 | Enters Description               |    |                                                                                                 |  
+|               |    |                                  | 12 | Asks for labels                                                                                 |  
+|               | 13 | Enters Labels                    |    |                                                                                                 |
+|               |    |                                  | 14 | Sets Priority of task to Low                                                                    |  
+|               |    |                                  | 15 | Sets due date to Today                                                                          |  
+|               |    |                                  | 16 | Creates and displays Task                                                                       |  
+|               | 17 | Logs out                         |    |                                                                                                 |  
+|               |    |                                  | 18 | Returns to Login Screen                                                                         |  
+
+| Setting Priority of Tasks |    | Actions Preformed by Actor: |    | Responses from the System:                                                                      |
+|---------------------------|----|-----------------------------|----|-------------------------------------------------------------------------------------------------|
+|                           | 1  | Press Log in                |    |                                                                                                 |
+|                           |    |                             | 2  | Asks for Login info                                                                             |
+|                           | 3  | Enters Login Info           |    |                                                                                                 |
+|                           |    |                             | 4  | Verifies Login Info, if invalid displays error and goes back to step 2, otherwise display lists |
+|                           | 5  | Selects List                |    |                                                                                                 |
+|                           |    |                             | 6  | Changes to chosen list                                                                          |
+|                           | 7  | Selects a Task              |    |                                                                                                 |
+|                           |    |                             | 8  | Changes to chosen Task                                                                          |
+|                           | 9  | Selects Change Priority     |    |                                                                                                 |
+|                           |    |                             | 10 | Displays Priority Options (Highest, High, Medium, Low)                                          |
+|                           | 11 | Selects one of the Options  |    |                                                                                                 |
+|                           |    |                             | 12 | Displays Task's new priority                                                                    |
+|                           | 13 | Logs out                    |    |                                                                                                 |
+|                           |    |                             | 14 | Returns to Login Screen                                                                         |
+
+| Adding a List |    | Actions Preformed by Actor: |    | Responses from the System:                                                                                                     |
+|---------------|----|-----------------------------|----|--------------------------------------------------------------------------------------------------------------------------------|
+|               | 1  | Press Log in                |    |                                                                                                                                |
+|               |    |                             | 2  | Asks for Login info                                                                                                            |
+|               | 3  | Enters Login Info           |    |                                                                                                                                |
+|               |    |                             | 4  | Verifies Login Info, if invalid displays error and goes back to step 2, otherwise display lists                                |
+|               | 5  | Select Create List          |    |                                                                                                                                |
+|               |    |                             | 6  | Asks for Title                                                                                                                 |
+|               | 7  | Inputs Title                |    |                                                                                                                                |
+|               |    |                             | 8  | Verifies that Title is not "Today", "Overdue", "Upcoming", or "Completed", if it is display invalid Title and return to step 6 |
+|               |    |                             | 9  | Creates and Displays List                                                                                                      |
+|               | 10 | Logs out                    |    |                                                                                                                                |
+|               |    |                             | 11 | Returns to Login Screen                                                                                                        |
+
+| Removing a List |    | Actions Preformed by Actor: |    | Responses from the System:                                                                                                                |
+|-----------------|----|-----------------------------|----|-------------------------------------------------------------------------------------------------------------------------------------------|
+|                 | 1  | Press Log in                |    |                                                                                                                                           |
+|                 |    |                             | 2  | Asks for Login info                                                                                                                       |
+|                 | 3  | Enters Login Info           |    |                                                                                                                                           |
+|                 |    |                             | 4  | Verifies Login Info, if invalid displays error and goes back to step 2, otherwise display lists                                           |
+|                 | 5  | Selects List                |    |                                                                                                                                           |
+|                 |    |                             | 6  | Changes to chosen list                                                                                                                    |
+|                 | 7  | Selects Remove List         |    |                                                                                                                                           |
+|                 |    |                             | 8  | Verifies that List is not "Today", "Overdue", "Upcoming", or "Completed", if it is display "Cannot remove this List" and return to step 6 |
+|                 |    |                             | 9  | Deletes List                                                                                                                              |
+|                 | 10 | Logs out                    |    |                                                                                                                                           |
+|                 |    |                             | 11 | Returns to Login Screen                                                                                                                   |
