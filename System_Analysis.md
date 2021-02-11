@@ -93,4 +93,25 @@
 |                  | 11 | Enters the subtask creation info |    |                                                                          |
 |                  |    |                                  | 12 | Creates the subtask                                                      |
 |                  | 13 | Logs out                         |    |                                                                          |
-|                  |    |                                  | 14 | Returns to login screen                                                  |
+|                  |    |                                  | 14 |
+
+| Adding a Task |    | Actions Preformed by Actor:      |    | Responses from the System:                                                                      |  |
+|---------------|----|----------------------------------|----|-------------------------------------------------------------------------------------------------|--|
+|               | 1  | Press Log in                     |    |                                                                                                 |  |
+|               |    |                                  | 2  | Asks for Login Info                                                                             |  |
+|               | 3  | Enters Login Info                |    |                                                                                                 |  |
+|               |    |                                  | 4  | Verifies Login Info, if invalid displays error and goes back to step 2, otherwise display lists |  |
+|               | 5  | Selects List to create a task in |    |                                                                                                 |  |
+|               |    |                                  | 6  | Changes to chosen list                                                                          |  |
+|               | 7  | Press Add New Task               |    |                                                                                                 |  |
+|               |    |                                  | 8  | Asks for Title                                                                                  |  |
+|               | 9  | Enters Title                     |    |                                                                                                 |  |
+|               |    |                                  | 10 | Asks for Description                                                                            |  |
+|               | 11 | Enters Description               |    |                                                                                                 |  |
+|               |    |                                  | 12 | Asks for labels                                                                                 |  |
+|               | 13 | Enters Labels                    |    |                                                                                                 |  |
+|               |    |                                  | 14 | Sets Priority of task to Low                                                                    |  |
+|               |    |                                  | 15 | Sets due date to Today                                                                          |  |
+|               |    |                                  | 16 | Creates and displays Task                                                                       |  |
+|               | 17 | Logs out                         |    |                                                                                                 |  |
+|               |    |                                  | 18 | Returns to Login Screen                                                                         |  |
