@@ -160,3 +160,37 @@
 |                 |    |                             | 9  | Deletes List                                                                                                                              |
 |                 | 10 | Logs out                    |    |                                                                                                                                           |
 |                 |    |                             | 11 | Returns to Login Screen                                                                                                                   |
+
+| Creating a Sub-List |    | Actions Preformed by Actor: |    | Responses from the System:                                                                      |  |
+|---------------------|----|-----------------------------|----|-------------------------------------------------------------------------------------------------|--|
+|                     | 1  | Press Log in                |    |                                                                                                 |  |
+|                     |    |                             | 2  | Asks for Login info                                                                             |  |
+|                     | 3  | Enters Login Info           |    |                                                                                                 |  |
+|                     |    |                             | 4  | Verifies Login Info, if invalid displays error and goes back to step 2, otherwise display lists |  |
+|                     | 5  | Selects List                |    |                                                                                                 |  |
+|                     |    |                             | 6  | Changes to chosen list                                                                          |  |
+|                     | 7  | Selects Create Sub-List     |    |                                                                                                 |  |
+|                     |    |                             | 8  | Asks for Title                                                                                  |  |
+|                     | 9  | Inputs Title                |    |                                                                                                 |  |
+|                     |    |                             | 10 | Creates and Displays Sub-List                                                                   |  |
+|                     | 11 | Logs out                    |    |                                                                                                 |  |
+|                     |    |                             | 12 | Returns to Logins Screen                                                                        |  |
+
+| Moving a Sub-List |    | Actions Preformed by Actor: |    | Responses from the System:                                                                      |  |
+|-------------------|----|-----------------------------|----|-------------------------------------------------------------------------------------------------|--|
+|                   | 1  | Press Log in                |    |                                                                                                 |  |
+|                   |    |                             | 2  | Asks for Login info                                                                             |  |
+|                   | 3  | Enters Login Info           |    |                                                                                                 |  |
+|                   |    |                             | 4  | Verifies Login Info, if invalid displays error and goes back to step 2, otherwise display lists |  |
+|                   | 5  | Selects List                |    |                                                                                                 |  |
+|                   |    |                             | 6  | Changes to chosen list                                                                          |  |
+|                   | 7  | Selects Sub-List            |    |                                                                                                 |  |
+|                   |    |                             | 8  | Changes to Sub-list                                                                              |  |
+|                   | 9  | Selects Options             |    |                                                                                                 |  |
+|                   |    |                             | 10 | Displays Sub-list Options                                                                        |  |
+|                   | 11 | Selects Move Sub-list        |    |                                                                                                 |  |
+|                   |    |                             | 12 | Displays Lists to move Sub-list to                                                               |  |
+|                   | 13 | Selects list to move to     |    |                                                                                                 |  |
+|                   |    |                             | 14 | Moves Sub-list to new list                                                                       |  |
+|                   | 15 | Logs out                    |    |                                                                                                 |  |
+|                   |    |                             | 16 | Returns to Login Screen                                                                         |  |
