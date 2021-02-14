@@ -1,7 +1,7 @@
 **Charter**     
 
-****Project Summary****- TBD.  
-Short-Term Goals: Get to know Team Members strengths and weaknesses.
+****Project Summary**** - Create a To-Do List manager according to the specifications listed in the course.   
+
 
 **Roles**- Garrett Stouffer as Team Leader, Git- John Baker-Heal, Design- Joshua Stearns, Development- Garrett Stouffer, Testing- Ekow Barlow, Deployment- Ekow Barlow, UI-Joshua Stearns, Requirements- Garrett Stouffer, Build- John Baker-Heal.  
 
