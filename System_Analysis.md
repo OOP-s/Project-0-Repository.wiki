@@ -251,4 +251,19 @@
 |                                                         |    |                                     | 16 | Log user out and shutdown system                   |
 
 
-                                                                  
+|       | Actor                 | System                                        |
+|----   |---------------------  |-----------------------------------------      |
+| 1     | Initiate program      |                                               |
+| 2     |                       | Display splash screen/prompt login            |
+| 3     | Enter Login info      |                                               |
+| 4     |                       | Verify Login info, display user's lists       |
+| 5     | Select list           |                                               |
+| 6     |                       | Display list                                  |
+| 7     | Select task           |                                               |
+| 8     |                       | Display task                                  |
+| 9     | Select label          |                                               |
+| 10    |                       | Show label options                            |
+| 11    | Select remove label   |                                               |
+| 12    |                       | remove label                                  |
+| 13    | Click shutdown        |                                               |
+| 14    |                       | Save info, logout user, shutdown              |                                                               
