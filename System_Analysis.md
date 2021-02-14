@@ -250,6 +250,85 @@
 |                                                         | 15 | Select shutdown                     |    |                                                    |
 |                                                         |    |                                     | 16 | Log user out and shutdown system                   |
 
+| Move a Completed SubTask |    | Actions Performed By Actor          |    | Responses From the System                                                |
+|--------------------------|----|-------------------------------------|----|--------------------------------------------------------------------------|
+|                          |  1 | Presses log in                      |    |                                                                          |
+|                          |    |                                     |  2 | Asks for login info                                                      |
+|                          |  3 | Enters login info                   |    |                                                                          |
+|                          |    |                                     |  4 | Checks login info. If invalid, displays an error and goes back to step 2 |
+|                          |  5 | Picks a list                        |    |                                                                          |
+|                          |    |                                     |  6 | Changes to the chosen list                                               |
+|                          |  7 | Chooses a task                      |    |                                                                          |
+|                          |    |                                     |  8 | Changes to the chosen task                                               |
+|                          |  9 | Chooses to show completed subtasks  |    |                                                                          |
+|                          |    |                                     | 10 | Displays finished subtasks                                               |
+|                          | 11 | Chooses to move a completed subtask |    |                                                                          |
+|                          |    |                                     | 12 | Moves the chosen subtask back to it's original task                      |
+|                          | 13 | Logs out                            |    |                                                                          |
+|                          |    |                                     | 14 | Returns to login screen                                                  |
+
+| Complete a Subtask |    | Actions Performed By Actor      |    | Responses From the System                                                |
+|--------------------|----|---------------------------------|----|--------------------------------------------------------------------------|
+|                    |  1 | Presses log in                  |    |                                                                          |
+|                    |    |                                 |  2 | Asks for login info                                                      |
+|                    |  3 | Enters login info               |    |                                                                          |
+|                    |    |                                 |  4 | Checks login info. If invalid, displays an error and goes back to step 2 |
+|                    |  5 | Picks a list                    |    |                                                                          |
+|                    |    |                                 |  6 | Changes to the chosen list                                               |
+|                    |  7 | Chooses a task                  |    |                                                                          |
+|                    |    |                                 |  8 | Changes to the chosen task                                               |
+|                    |  9 | Chooses a subtask               |    |                                                                          |
+|                    |    |                                 | 10 | Changes to the chosen subtask                                            |
+|                    | 11 | Chooses to complete the subtask |    |                                                                          |
+|                    |    |                                 | 12 | Moves the subtask to the completed subtasks section                      |
+|                    | 13 | Logs out                        |    |                                                                          |
+|                    |    |                                 | 14 | Returns to login screen                                                  |
+
+| Select a List for Display |   | Actions Performed By Actor              |    | Responses From the System                                                |
+|---------------------------|---|-----------------------------------------|----|--------------------------------------------------------------------------|
+|                           | 1 | Presses log in                          |    |                                                                          |
+|                           |   |                                         |  2 | Asks for login info                                                      |
+|                           | 3 | Enters login info                       |    |                                                                          |
+|                           |   |                                         |  4 | Checks login info. If invalid, displays an error and goes back to step 2 |
+|                           | 5 | Picks a list                            |    |                                                                          |
+|                           |   |                                         |  6 | Changes to the chosen list                                               |
+|                           | 7 | Chooses to set the list to be displayed |    |                                                                          |
+|                           |   |                                         |  8 | Changes the displayed list to the chosen list                            |
+|                           | 9 | Logs out                                |    |                                                                          |
+|                           |   |                                         | 10 | Returns to login screen                                                  |
+
+| Make a sublist into a list |    | Actions Performed By Actor              |    | Responses From the System                                                |
+|----------------------------|----|-----------------------------------------|----|--------------------------------------------------------------------------|
+|                            |  1 | Presses log in                          |    |                                                                          |
+|                            |    |                                         |  2 | Asks for login info                                                      |
+|                            |  3 | Enters login info                       |    |                                                                          |
+|                            |    |                                         |  4 | Checks login info. If invalid, displays an error and goes back to step 2 |
+|                            |  5 | Picks a list                            |    |                                                                          |
+|                            |    |                                         |  6 | Changes to the chosen list                                               |
+|                            |  7 | Picks a sublist                         |    |                                                                          |
+|                            |    |                                         |  8 | Changes to the chosen sublist                                            |
+|                            |  9 | Chooses to make the sublist into a list |    |                                                                          |
+|                            |    |                                         | 10 | Changes the sublist into a list                                          |
+|                            | 11 | Logs out                                |    |                                                                          |
+|                            |    |                                         | 12 | Returns to login screen                                                  |
+
+| Remove a sublist |    | Actions Performed By Actor    |    | Responses From the System                                                |
+|------------------|----|-------------------------------|----|--------------------------------------------------------------------------|
+|                  |  1 | Presses log in                |    |                                                                          |
+|                  |    |                               |  2 | Asks for login info                                                      |
+|                  |  3 | Enters login info             |    |                                                                          |
+|                  |    |                               |  4 | Checks login info. If invalid, displays an error and goes back to step 2 |
+|                  |  5 | Picks a list                  |    |                                                                          |
+|                  |    |                               |  6 | Changes to the chosen list                                               |
+|                  |  7 | Picks a sublist               |    |                                                                          |
+|                  |    |                               |  8 | Changes to the chosen sublist                                            |
+|                  |  9 | Chooses to remove the sublist |    |                                                                          |
+|                  |    |                               | 10 | Removes the sublist                                                      |
+|                  | 11 | Logs out                      |    |                                                                          |
+|                  |    |                               | 12 | Returns to login screen                                                  |
+
+
+
 
 |       | Actor                 | System                                        |
 |----   |---------------------  |-----------------------------------------      |
