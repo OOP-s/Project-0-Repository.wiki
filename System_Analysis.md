@@ -194,3 +194,61 @@
 |                   |    |                             | 14 | Moves Sub-list to new list                                                                       |  |
 |                   | 15 | Logs out                    |    |                                                                                                 |  |
 |                   |    |                             | 16 | Returns to Login Screen                                                                         |  |
+
+| Adding a label  |    | Actions by Actor:           |    | Responses:                                                      |
+|-----------------|----|-----------------------------|----|-----------------------------------------------------------------|
+|                 | 1  | Initiate Program            |    |                                                                 |
+|                 |    |                             | 2  | Display login screen                                            |
+|                 | 3  | Enter login information     |    |                                                                 |
+|                 |    |                             | 4  | Verify login information and display use list                   |
+|                 | 5  | Selects List                |    |                                                                 |
+|                 |    |                             | 6  | Display list                                                    |
+|                 | 7  | Select task                 |    |                                                                 |
+|                 |    |                             | 8  | Display task options                                            |
+|                 | 9  | Select add label            |    |                                                                 |
+|                 |    |                             | 10 | Add label                                                       |
+|                 | 11 | Select save                 |    |                                                                 |
+|                 |    |                             | 12 | Save changes                                                    |
+|                 | 13 | Select shut down system     |    |                                                                 |
+|                 |    |                             | 14 | Log user out and shut down                                      |
+
+| Mark a Task as Complete  |    | Actions by Actor:           |    | Responses:                                                      |
+|--------------------------|----|-----------------------------|----|-----------------------------------------------------------------|
+|                          | 1  | Initiate Program            |    |                                                                 |
+|                          |    |                             | 2  | Display login screen                                            |
+|                          | 3  | Enter login information     |    |                                                                 |
+|                          |    |                             | 4  | Verify login information and display use list                   |
+|                          | 5  | Select List                 |    |                                                                 |
+|                          |    |                             | 6  | Display list                                                    |
+|                          | 7  | Select task                 |    |                                                                 |
+|                          |    |                             | 8  | Display task                                                    |
+|                          | 9  | Select task Menu            |    |                                                                 |
+|                          |    |                             | 10 | Display task Menu                                               |
+|                          | 11 | Mark Task as Complete       |    |                                                                 |
+|                          |    |                             | 12 | Move task to complete list and prompt user to save and exit     |
+|                          | 13 | Select Save                 |    |                                                                 |
+|                          |    |                             | 14 | Save task in complete list                                      |
+|                          | 15 | Select Shutdown             |    |                                                                 |
+|                          |    |                             | 16 | Log out user shutdown system                                    |
+
+| Move tasks in completed list back to the original list  |    | Actions by Actor:                   |    | Response:                                          |
+|---------------------------------------------------------|----|-------------------------------------|----|----------------------------------------------------|
+|                                                         | 1  | Initiate Program                    |    |                                                    |
+|                                                         |    |                                     | 2  | Display login screen and prompt login              |
+|                                                         | 3  | Enter login information             |    |                                                    |
+|                                                         |    |                                     | 4  | Verify login information and display use list      |
+|                                                         | 5  | Select completed list               |    |                                                    |
+|                                                         |    |                                     | 6  | Display completed list                             |
+|                                                         | 7  | Select task                         |    |                                                    |
+|                                                         |    |                                     | 8  | Display task                                       |
+|                                                         | 9  | Select task menu                    |    |                                                    |
+|                                                         |    |                                     | 10 | Display task menu                                  |
+|                                                         | 11 | Deselect mark task as as complete   |    |                                                    | 
+|                                                         |    |                                     | 12 | Move task back to uncompleted/ original list       |
+|                                                         | 13 | Select save                         |    |                                                    |
+|                                                         |    |                                     | 14 | Save changes                                       |
+|                                                         | 15 | Select shutdown                     |    |                                                    |
+|                                                         |    |                                     | 16 | Log user out and shutdown system                   |
+
+
+                                                                  
