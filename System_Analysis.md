@@ -339,3 +339,22 @@
 | 8                    	|                          	| verify passwords match. if so set new password 	|
 | 9                    	| log out                  	|                                                	|
 | 10                   	|                          	| save information, log out                      	|                                              
+
+| Duplicate a subtask |    | Actions by Actor:                  |    | Response:                                       |
+|---------------------|----|------------------------------------|----|-------------------------------------------------|
+|                     |  1 | Initiate Program                   |    |                                                 |
+|                     |    |                                    | 2  | Display login screen and prompt login           |
+|                     | 3  | Enter login information            |    |                                                 |
+|                     |    |                                    | 4  | Verify information and display                  |
+|                     | 5  | Select list                        |    |                                                 |
+|                     |    |                                    | 6  | Display list                                    |
+|                     | 7  | Select sublist                     |    |                                                 |
+|                     |    |                                    | 8  | Display sublist                                 |
+|                     | 9  | Select sublist menu                |    |                                                 |
+|                     |    |                                    | 10 | Display sublist menu                            |
+|                     | 11 | Select duplicate sublist           |    |                                                 |
+|                     |    |                                    | 12 | Duplicate sublist                               |
+|                     | 13 | Select save changes                |    |                                                 |
+|                     |    |                                    | 14 | Save changes                                    |
+|                     | 14 | Log out                            |    |                                                 |
+|                     |    |                                    | 15 | log out and shutdown system                     |
