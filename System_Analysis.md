@@ -1,4 +1,4 @@
-![Alternate Image Text](~/git/Group_Project/Project-0-Repository/Project-0-Repository.wiki/images/UseCaseDiagram.png "Use Case Diagram")
+![Alternate Image Text](/home/garrett/git/Group_Project/Project-0-Repository/Project-0-Repository.wiki/images/UseCaseDiagram.png "Use Case Diagram")
 
 Tasks
 
