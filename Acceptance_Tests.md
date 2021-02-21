@@ -21,4 +21,44 @@ When: The User presses add new task while in the Upcoming list
 Then: The System requests a Title and description and possible labels  
 And: The System sets the Priority of task to low and sets due date to Today when creating the task.  
 
-**Feature: Adding a Label**
+**Feature: Adding a Label**  
+
+**Feature: Remove Label**  
+
+**Feature: Reschedule an overdue task**  
+
+**Moving Tasks**  
+
+**Duplicate a Task**  
+
+**Mark a Task Complete**  
+
+**Show Completed Tasks**  
+
+**Move Completed Tasks back to Original List**  
+
+**Setting Priority of Tasks**  
+
+**Making a Subtask**  
+
+**Move Completed Subtask**  
+
+**Duplicate a Subtask**  
+
+**Complete a Subtask**  
+
+**Adding a List**  
+
+**Removing a List**  
+
+**Select a List for Display**  
+
+**Creating a Sublist**  
+
+**Moving a Sublist**  
+
+**Make a Sublist into a List**  
+
+**Remove a Sublist**  
+
+**Admin Password Reset**  
