@@ -27,38 +27,38 @@ And: The System sets the Priority of task to low and sets due date to Today when
 
 **Feature: Reschedule an overdue task**  
 
-**Moving Tasks**  
+**Feature: Moving Tasks**  
 
-**Duplicate a Task**  
+**Feature: Duplicate a Task**  
 
-**Mark a Task Complete**  
+**Feature: Mark a Task Complete**  
 
-**Show Completed Tasks**  
+**Feature: Show Completed Tasks**  
 
-**Move Completed Tasks back to Original List**  
+**Feature: Move Completed Tasks back to Original List**  
 
-**Setting Priority of Tasks**  
+**Feature: Setting Priority of Tasks**  
 
-**Making a Subtask**  
+**Feature: Making a Subtask**  
 
-**Move Completed Subtask**  
+**Feature: Move Completed Subtask**  
 
-**Duplicate a Subtask**  
+**Feature: Duplicate a Subtask**  
 
-**Complete a Subtask**  
+**Feature: Complete a Subtask**  
 
-**Adding a List**  
+**Feature: Adding a List**  
 
-**Removing a List**  
+**Feature: Removing a List**  
 
-**Select a List for Display**  
+**Feature: Select a List for Display**  
 
-**Creating a Sublist**  
+**Feature: Creating a Sublist**  
 
-**Moving a Sublist**  
+**Feature: Moving a Sublist**  
 
-**Make a Sublist into a List**  
+**Feature: Make a Sublist into a List**  
 
-**Remove a Sublist**  
+**Feature: Remove a Sublist**  
 
-**Admin Password Reset**  
+**Feature: Admin Password Reset**  
