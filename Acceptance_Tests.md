@@ -1,11 +1,11 @@
-Feature: Adding a Task 
-Scenario: User wants to add a new task to a list
-Given: Richard Little is logged in
-And: The user has a Project 1 list
-And: Project one three uncompleted tasks.
-When: The user presses add new task while in Project 1
-Then: The System requests a Title and description and possible labels
-And: The System sets the Priority of task to low and sets due date to Today when creating the task. 
+Feature: Adding a Task  
+Scenario: User wants to add a new task to a list  
+Given: Richard Little is logged in  
+And: The user has a Project 1 list  
+And: Project one three uncompleted tasks.  
+When: The user presses add new task while in Project 1  
+Then: The System requests a Title and description and possible labels  
+And: The System sets the Priority of task to low and sets due date to Today when creating the task.   
 
 Feature: Adding a Task
 Scenario: User wants to add a new task to a sublist.
