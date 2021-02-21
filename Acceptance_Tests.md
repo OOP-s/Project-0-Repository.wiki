@@ -17,6 +17,6 @@ And: The System sets the Priority of task to low and sets due date to Today when
 
 Scenario: User wants to add a new task to the Upcoming list.  
 Given: Jermaine Mckinley is logged in  
-When: The User presses add new task while in the Upcoming list 
+When: The User presses add new task while in the Upcoming list  
 Then: The System requests a Title and description and possible labels  
 And: The System sets the Priority of task to low and sets due date to Today when creating the task.  
