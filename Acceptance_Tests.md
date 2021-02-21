@@ -24,6 +24,27 @@ And: The System sets the Priority of task to low and sets due date to Today when
 **Feature: Adding a Label**  
 
 **Feature: Remove Label**  
+Scenario: User wants to remove a label from a Task.  
+Given: John Verst is logged in  
+And: The user has a  Project 1 list  
+And: Project 1 contains Task 1.0 that is labeled “Optional”  
+When: The user navigates to Task 1.0 and clicks Remove Label “Optional”  
+Then: The System removes the label from Task 1.0  
+
+Scenario: User wants to remove a label from a Sub-Task.  
+Given: Ashley Juarez is logged in  
+And: The user has a Project 1 list with a Part 1 sublist  
+And: Part 1 contains Task 1.0 that is labeled “Important” and “Urgent”  
+When: The user navigates to Task 1.0 and clicks Remove Label and then “Urgent”  
+Then: The System removes the label “Urgent” from Task 1.0  
+
+Scenario: The User attempts to remove a label that doesn’t exist  
+Given: Brenda Hoskins is logged in  
+And: The user has a Project 1 list and Project 2 list  
+And: Project 1 list contains sublist Part 1, Task 1.0, and Task 2.0  
+And: Task 1.0 has no labels.  
+When: The user navigates to Task 1.0 and clicks Remove Label  
+Then: The System displays a message to the user that Task 1.0 doesn’t have any labels to remove.  
 
 **Feature: Reschedule an overdue task**  
 
