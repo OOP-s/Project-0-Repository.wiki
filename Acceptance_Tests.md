@@ -1,4 +1,4 @@
-**Feature: Adding a Task **  
+**Feature: Adding a Task**    
 Scenario: User wants to add a new task to a list  
 Given: Richard Little is logged in  
 And: The user has a Project 1 list  
