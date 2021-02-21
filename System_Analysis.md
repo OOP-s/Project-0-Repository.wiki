@@ -1,3 +1,5 @@
+![](~/git/Group_Project/Project-0-Repository/Project-0-Repository.wiki/images/UseCaseDiagram.png "Use Case Diagram")
+
 Tasks
 
 | Adding a Task |    | Actions Preformed by Actor:      |    | Responses from the System:                                                                      |
@@ -295,7 +297,7 @@ Sublist
 |                     |    |                             | 2  | Asks for Login info                                                                             |
 |                     | 3  | Enters Login Info           |    |                                                                                                 |
 |                     |    |                             | 4  | Verifies Login Info, if invalid displays error and goes back to step 2, otherwise display lists |
-|                     | 5  | Selects List                |    |                                                                                                 | 
+|                     | 5  | Selects List                |    |                                                                                                 |
 |                     |    |                             | 6  | Changes to chosen list                                                                          |
 |                     | 7  | Selects Create Sub-List     |    |                                                                                                 |
 |                     |    |                             | 8  | Asks for Title                                                                                  |
@@ -353,7 +355,7 @@ Sublist
 |                  | 11 | Logs out                      |    |                                                                          |
 |                  |    |                               | 12 | Returns to login screen                                                  |
 
-Admin 
+Admin
 
 | Admin Password Reset |    | Admin                    |    | System                                         |
 |----------------------|--- |----------------------    |--- |-------------------------------------------     |
@@ -367,4 +369,3 @@ Admin
 |                      |    |                          |  8 | verify passwords match. if so set new password |
 |                      |  9 | log out                  |    |                                                |
 |                      |    |                          | 10 | save information, log out                      |
-
