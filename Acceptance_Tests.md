@@ -47,6 +47,13 @@ When: The user navigates to Task 1.0 and clicks Remove Label
 Then: The System displays a message to the user that Task 1.0 doesn’t have any labels to remove.  
 
 **Feature: Reschedule an overdue task**  
+Scenario: The User wants to reschedule an Overdue Task  
+Given: Isaac Loomis is logged in  
+And: The user has a Project 1 and Project 2 list  
+And: Project 1 contains three tasks and a sublist Part 1.  
+And: Task 3.0 was originally in Project 1 but is now in the Overdue list.  
+When: The user navigates to the Overdue list and selects Task 3.0 to reschedule for tomorrow.  
+Then: The System changes Task 3.0 back to Project 1 list and changes it’s due date to the following day.  
 
 **Feature: Moving Tasks**  
 
