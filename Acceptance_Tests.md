@@ -259,8 +259,14 @@ And: The user has a Project 1 list and Project 2 list
 When: User selects Project 1
 Then: Display Project 1 list
 
+**Feature: Creating a Sublist**  
+Scenario: User wants to create a Sublist  
+Given: Lebron James is logged in  
+And: The user has a Project 1 and Project 2 list.  
+And: Project 2 contains three tasks and two Sublists called Part 1 and Part 2.  
+When: The user navigates to Project 2 and selects Create Sublist  
+Then: The System requests a Title and then creates the sublist.  
 
-**Feature: Creating a Sublist** 
 
 **Feature: Moving a Sublist**  
 
