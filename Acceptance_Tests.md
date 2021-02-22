@@ -268,7 +268,14 @@ When: The user navigates to Project 2 and selects Create Sublist
 Then: The System requests a Title and then creates the sublist.  
 
 
-**Feature: Moving a Sublist**  
+**Feature: Moving a Sublist**   
+Scenario: User wants to move a sublist from one list to another.  
+Given: Nikola Jokic is logged in  
+And: The User has a Project 1 and Project 2 list  
+And: Project 1 contains sublists Part 1 and Part 2  
+And: Part 1 contains five tasks.   
+When: The User navigates to Part 1 sublist and selects Move Sublist to Today list  
+Then: The system moves the Part 1 sublist to the Today list.  
 
 **Feature: Make a Sublist into a List**  
 
