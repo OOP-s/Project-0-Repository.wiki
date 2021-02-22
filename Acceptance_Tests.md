@@ -7,6 +7,7 @@ When: The user presses add new task while in Project 1
 Then: The System requests a Title and description and possible labels  
 And: The System sets the Priority of task to low and sets due date to Today when creating the task.   
 
+
 Scenario: User wants to add a new task to a sublist.  
 Given: Betty Cole is logged in  
 And: The user has a Project 1 list and Project 2 list  
@@ -15,13 +16,28 @@ When: The user press add new task while in the Part 1 sublist
 Then: The System requests a Title and description and possible labels  
 And: The System sets the Priority of task to low and sets due date to Today when creating the task.   
 
+
 Scenario: User wants to add a new task to the Upcoming list.  
 Given: Jermaine Mckinley is logged in  
 When: The User presses add new task while in the Upcoming list  
 Then: The System requests a Title and description and possible labels  
 And: The System sets the Priority of task to low and sets due date to Today when creating the task.  
 
+
 **Feature: Adding a Label**  
+Scenario: User would like to add a label to a task
+Given: John Cole is logged in
+And: The user selects a list from project 1 
+When: User selects add label to task in list
+Then: User labels the selected task
+
+
+Scenario: User wants to add a label to a created sub task
+Given: John Cole is logged in
+And: The user selects a task from list 
+When: User selects add label to sub task in task
+Then: User labels the selected task
+
 
 **Feature: Remove Label**  
 Scenario: User wants to remove a label from a Task.  
@@ -31,12 +47,14 @@ And: Project 1 contains Task 1.0 that is labeled “Optional”
 When: The user navigates to Task 1.0 and clicks Remove Label “Optional”  
 Then: The System removes the label from Task 1.0  
 
+
 Scenario: User wants to remove a label from a Sub-Task.  
 Given: Ashley Juarez is logged in  
 And: The user has a Project 1 list with a Part 1 sublist  
 And: Part 1 contains Task 1.0 that is labeled “Important” and “Urgent”  
 When: The user navigates to Task 1.0 and clicks Remove Label and then “Urgent”  
 Then: The System removes the label “Urgent” from Task 1.0  
+
 
 Scenario: The User attempts to remove a label that doesn’t exist  
 Given: Brenda Hoskins is logged in  
@@ -45,6 +63,7 @@ And: Project 1 list contains sublist Part 1, Task 1.0, and Task 2.0
 And: Task 1.0 has no labels.  
 When: The user navigates to Task 1.0 and clicks Remove Label  
 Then: The System displays a message to the user that Task 1.0 doesn’t have any labels to remove.  
+
 
 **Feature: Reschedule an overdue task**  
 Scenario: The User wants to reschedule an Overdue Task  
@@ -55,33 +74,155 @@ And: Task 3.0 was originally in Project 1 but is now in the Overdue list.
 When: The user navigates to the Overdue list and selects Task 3.0 to reschedule for tomorrow.  
 Then: The System changes Task 3.0 back to Project 1 list and changes it’s due date to the following day.  
 
+
 **Feature: Moving Tasks**  
+Scenario: User needs to move tasks between lists
+Given: John Cole is logged in
+And: The user has project 1 list and project 2 with list of completed tasks 
+When: User selects move task from 1 to 2 
+Then: Task moves from project 1 list to project 2 completed list
+
+
+Scenario: User wants to move sub tasks from completed from one list to another 
+Given: John Cole is logged in
+And: The user has project 1 list and project 2 with list of completed tasks 
+When: User selects move sub task from 1 to 2 
+Then: Sub task moves from project 1 task to project 2 completed task 
+
 
 **Feature: Duplicate a Task**  
+Scenario: User needs to duplicate a task
+Given: John Cole is logged in
+And: User has project 1 list
+When: User selects duplicate task in project 1
+Then: Task is duplicated in list
+
+
+Scenario: User needs to duplicate old task
+Given: John Cole is logged in
+And: User has tasks in project 1 list
+When: User selects duplicate old task in project 1
+Then: Old task is duplicated iin list
+
+
+Scenario: User needs to duplicate sub task
+Given: John Cole is logged in
+And: User has tasks in project 1 list
+When: User selects duplicate sub task in project 1
+Then: Sub task is duplicated in task
+
+
+Scenario: User needs to duplicate completed sub task
+Given: John Cole is logged in
+And: User has tasks in project 1 list
+When: User selects duplicate completed sub task in project 1
+Then: Completed sub task is duplicated in task
+
 
 **Feature: Mark a Task Complete**  
+Scenario: User needs to mark task as complete
+Given: John Cole is logged in
+And: Project 1 has list of tasks and project 2 has list of completed tasks
+When: User selects an item and marks as compplete
+Then: Item is marked as completed and move to project 2
+
+
+Scenario: User need to mark a sub task as complete
+Given: John Cole is logged in
+And: Project 1 has list of tasks and project 2 has list of completed tasks
+And: Tasks in list contains sub tasks that are completed
+When: User selects a sub task and marks as compplete
+Then: Sub task is marked as completed 
+
+
+Scenario: User wants to mark uncompleted task as complete
+Given: John Cole is logged in
+And: Project 1 contains list of task
+When: User selects mark task as complete
+Then: System prompts user that task isn't complete
+And: System ask user if they would like to mark task as complete anyways
+
 
 **Feature: Show Completed Tasks**  
+Scenario: User needs the completed tasks to be displayed
+Given: John Cole is logged in 
+And: Project 1 has two items, and 2 coompleted tasks
+When: User slects project 1
+Then: The completed tasks for that list are displayed
+
+
+Scenario: User wants to show completed tasks that has been deleted
+Given: John Cole is logged in
+And: Project 1 has two items, and 2 completed tasks, Task 1 and 2
+And: Task 1 has been deleted
+When: User selects project 1, Task 1
+Then: User gets an error message stating that Task 1 doesn't exit
+
 
 **Feature: Move Completed Tasks back to Original List**  
+Scenario: User have to move a task from the completed lists back to the original list
+Given: John Cole is logged in 
+And: The user has project 1 list and project 2 with list of completed tasks 
+When: User unmarks a task as complete
+Then: Task moves back to project 1
+
 
 **Feature: Setting Priority of Tasks**  
 
+
 **Feature: Making a Subtask**  
+Scenario: User is creating a sub task from a task
+Given: John Cole is logged in
+And: Project 1 contain list of all tasks
+When: User selects a task and create a task within
+Then: System categorize as a sub task
+
+
+**Feature: Show Completed Tasks**
+Scenario: User needs the completed tasks to be displayed
+Given: John Cole is logged in 
+And: Project 1 has two items, and 2 coompleted tasks
+When: User slects project 1
+Then: The completed tasks for that list are displayed
+
+
+Scenario: User wants to show completed tasks that has been deleted
+Given: John Cole is logged in
+And: Project 1 has two items, and 2 completed tasks, Task 1 and 2
+And: Task 1 has been deleted
+When: User selects project 1, Task 1
+Then: User gets an error message stating that Task 1 doesn't exit
+
 
 **Feature: Move Completed Subtask**  
 
+
 **Feature: Duplicate a Subtask**  
+Scenario: User needs to duplicate completed sub task
+Given: John Cole is logged in
+And: User has tasks in project 1 list
+When: User selects duplicate completed sub task in project 1
+Then: Completed sub task is duplicated in task
+
 
 **Feature: Complete a Subtask**  
 
+
 **Feature: Adding a List**  
+
 
 **Feature: Removing a List**  
 
-**Feature: Select a List for Display**  
 
-**Feature: Creating a Sublist**  
+**Feature: Select a List for Display**  
+Scenario: User is selecting a specific list to display
+Given: John Cole is logged in
+And: The user has a Project 1 list and Project 2 list
+When: User selects Project 1
+Then: Display Project 1 list
+
+
+**Feature: Creating a Sublist** 
 
 **Feature: Moving a Sublist**  
 
