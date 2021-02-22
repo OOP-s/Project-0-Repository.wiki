@@ -1,1 +1,2 @@
-![alternate image text](images/"Class Diagram.png")
+![Alternate Image Text](images/ClassDiagram.png "Class Diagram")
+
