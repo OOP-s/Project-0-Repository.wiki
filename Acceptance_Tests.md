@@ -273,5 +273,12 @@ Then: The System requests a Title and then creates the sublist.
 **Feature: Make a Sublist into a List**  
 
 **Feature: Remove a Sublist**  
+Scenario: User wants to remove a Sublist  
+Given: Kevin Durant is logged in  
+And: The user has a Project 1 and Project 2 list  
+And: Project 1 contains 4 Sublist including Part 1, 2, 3, and 4  
+And: Part 3 contains three tasks.   
+When: The user navigates to the Part 3 Sublist and clicks remove Sublist  
+Then: The System removes the Part 3 Sublist and its contents.  
 
 **Feature: Admin Password Reset**  
