@@ -26,16 +26,24 @@ And: The System sets the Priority of task to low and sets due date to Today when
 
 **Feature: Adding a Label**  
 Scenario: User would like to add a label to a task
+
 Given: John Cole is logged in
+
 And: The user selects a list from project 1 
+
 When: User selects add label to task in list
+
 Then: User labels the selected task
 
 
 Scenario: User wants to add a label to a created sub task
+
 Given: John Cole is logged in
+
 And: The user selects a task from list 
+
 When: User selects add label to sub task in task
+
 Then: User labels the selected task
 
 
@@ -77,93 +85,144 @@ Then: The System changes Task 3.0 back to Project 1 list and changes it’s due 
 
 **Feature: Moving Tasks**  
 Scenario: User needs to move tasks between lists
+
 Given: John Cole is logged in
+
 And: The user has project 1 list and project 2 with list of completed tasks 
+
 When: User selects move task from 1 to 2 
+
 Then: Task moves from project 1 list to project 2 completed list
 
 
 Scenario: User wants to move sub tasks from completed from one list to another 
+
 Given: John Cole is logged in
+
 And: The user has project 1 list and project 2 with list of completed tasks 
+
 When: User selects move sub task from 1 to 2 
+
 Then: Sub task moves from project 1 task to project 2 completed task 
 
 
 **Feature: Duplicate a Task**  
 Scenario: User needs to duplicate a task
+
 Given: John Cole is logged in
+
 And: User has project 1 list
+
 When: User selects duplicate task in project 1
+
 Then: Task is duplicated in list
 
 
 Scenario: User needs to duplicate old task
+
 Given: John Cole is logged in
+
 And: User has tasks in project 1 list
+
 When: User selects duplicate old task in project 1
+
 Then: Old task is duplicated iin list
 
 
 Scenario: User needs to duplicate sub task
+
 Given: John Cole is logged in
+
 And: User has tasks in project 1 list
+
 When: User selects duplicate sub task in project 1
+
 Then: Sub task is duplicated in task
 
 
 Scenario: User needs to duplicate completed sub task
+
 Given: John Cole is logged in
+
 And: User has tasks in project 1 list
+
 When: User selects duplicate completed sub task in project 1
+
 Then: Completed sub task is duplicated in task
 
 
 **Feature: Mark a Task Complete**  
 Scenario: User needs to mark task as complete
+
 Given: John Cole is logged in
+
 And: Project 1 has list of tasks and project 2 has list of completed tasks
+
 When: User selects an item and marks as compplete
+
 Then: Item is marked as completed and move to project 2
 
 
 Scenario: User need to mark a sub task as complete
+
 Given: John Cole is logged in
+
 And: Project 1 has list of tasks and project 2 has list of completed tasks
+
 And: Tasks in list contains sub tasks that are completed
+
 When: User selects a sub task and marks as compplete
+
 Then: Sub task is marked as completed 
 
 
 Scenario: User wants to mark uncompleted task as complete
+
 Given: John Cole is logged in
+
 And: Project 1 contains list of task
+
 When: User selects mark task as complete
+
 Then: System prompts user that task isn't complete
+
 And: System ask user if they would like to mark task as complete anyways
 
 
 **Feature: Show Completed Tasks**  
 Scenario: User needs the completed tasks to be displayed
+
 Given: John Cole is logged in 
+
 And: Project 1 has two items, and 2 coompleted tasks
+
 When: User slects project 1
+
 Then: The completed tasks for that list are displayed
 
 
 Scenario: User wants to show completed tasks that has been deleted
+
 Given: John Cole is logged in
+
 And: Project 1 has two items, and 2 completed tasks, Task 1 and 2
+
 And: Task 1 has been deleted
+
 When: User selects project 1, Task 1
+
 Then: User gets an error message stating that Task 1 doesn't exit
 
 
 **Feature: Move Completed Tasks back to Original List**  
 Scenario: User have to move a task from the completed lists back to the original list
+
 Given: John Cole is logged in 
+
 And: The user has project 1 list and project 2 with list of completed tasks 
+
 When: User unmarks a task as complete
+
 Then: Task moves back to project 1
 
 
@@ -186,40 +245,84 @@ Then: The System changes the priority of Task 3.3 to Highest.
 
 **Feature: Making a Subtask**  
 Scenario: User is creating a sub task from a task
+
 Given: John Cole is logged in
+
 And: Project 1 contain list of all tasks
+
 When: User selects a task and create a task within
+
 Then: System categorize as a sub task
 
 
 **Feature: Show Completed Tasks**
 Scenario: User needs the completed tasks to be displayed
+
 Given: John Cole is logged in 
+
 And: Project 1 has two items, and 2 completed tasks
+
 When: User selects project 1
+
 Then: The completed tasks for that list are displayed
 
 
 Scenario: User wants to show completed tasks that has been deleted
+
 Given: John Cole is logged in
+
 And: Project 1 has two items, and 2 completed tasks, Task 1 and 2
+
 And: Task 1 has been deleted
+
 When: User selects project 1, Task 1
+
 Then: User gets an error message stating that Task 1 doesn't exit
 
 
 **Feature: Move Completed Subtask**  
+Scenario: User wants to move completed sub task
 
+Given: John Cole is logged in
+
+And: Project 1 has two tasks, Task 1 and 2
+
+And: Task 1 sub tasks and Task 2 contain completed sub taks
+
+When: User selects completed sub task in task 1 and move to task 2
+
+Then: Sub task is moved to Task 2 containing completed sub tasks
 
 **Feature: Duplicate a Subtask**  
 Scenario: User needs to duplicate completed sub task
+
 Given: John Cole is logged in
+
 And: User has tasks in project 1 list
+
 When: User selects duplicate completed sub task in project 1
+
 Then: Completed sub task is duplicated in task
 
 
 **Feature: Complete a Subtask**  
+Scenario: User wants to completed a sub task
+
+Given: John Cole is logged in
+
+And: List A contains a series of sub tasks in a task
+
+And: Sub tasks contains several to do lists
+
+When: User selects a sub task
+
+Then: To do list in sub task is displayed
+
+Then: User completes to do list in sub task
+
+And: User selects complete after going through to do list
+
+Then: System recognizes sub task as complete
 
 
 **Feature: Adding a List**   
@@ -254,9 +357,13 @@ Then: The System tells the user that it cannot remove this list.
 
 **Feature: Select a List for Display**  
 Scenario: User is selecting a specific list to display
+
 Given: John Cole is logged in
+
 And: The user has a Project 1 list and Project 2 list
+
 When: User selects Project 1
+
 Then: Display Project 1 list
 
 **Feature: Creating a Sublist**  
