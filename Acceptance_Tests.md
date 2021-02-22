@@ -167,8 +167,22 @@ When: User unmarks a task as complete
 Then: Task moves back to project 1
 
 
-**Feature: Setting Priority of Tasks**  
+**Feature: Setting Priority of Tasks**   
+Scenario: User wants to change the priority of a Task in a list  
+Given: Jack Keating is logged in  
+And: The user has a Project 1 list  
+And: Project 1 contains three tasks  
+And: Task 1.0 has a priority of Low  
+When: The user navigates to Task 1.0 and clicks change Priority to High  
+Then: The System changes the priority of Task 1.0 to High  
 
+Scenario: User wants to change the priority of a Task in a sublist  
+Given: Owen Ruggeri is logged in  
+And: The user has a Project 1 and Project 2 list  
+And: Project 1 contains three tasks and a sublist Part 1.  
+And: Part 1 contains Task 3.3 which has a priority of Medium  
+When: the user navigates to Task 3.3 and clicks change Priority to Highest  
+Then: The System changes the priority of Task 3.3 to Highest.  
 
 **Feature: Making a Subtask**  
 Scenario: User is creating a sub task from a task
@@ -181,8 +195,8 @@ Then: System categorize as a sub task
 **Feature: Show Completed Tasks**
 Scenario: User needs the completed tasks to be displayed
 Given: John Cole is logged in 
-And: Project 1 has two items, and 2 coompleted tasks
-When: User slects project 1
+And: Project 1 has two items, and 2 completed tasks
+When: User selects project 1
 Then: The completed tasks for that list are displayed
 
 
