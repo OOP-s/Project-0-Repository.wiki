@@ -278,6 +278,12 @@ When: The User navigates to Part 1 sublist and selects Move Sublist to Today lis
 Then: The system moves the Part 1 sublist to the Today list.  
 
 **Feature: Make a Sublist into a List**  
+Scenario: User wants to change a sublist into a List  
+Given: Joel Embiid is logged in  
+And: The user has a Project 1 list  
+And: Project 1 contains a Part 1 and Part 2 sublist.  
+When: The user navigates to Part 2 and clicks Change Sublist to List.  
+Then: The System changes Part 2 to a list and sets the priority and date to default.  
 
 **Feature: Remove a Sublist**  
 Scenario: User wants to remove a Sublist  
