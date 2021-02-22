@@ -238,8 +238,19 @@ When: The user inputs the list title as “Today”
 Then: The System displays Invalid Title and asks for a different title.   
 
 
-**Feature: Removing a List**  
+**Feature: Removing a List**   
+Scenario: User wants to remove a List  
+Given: Fred Vanfleet is logged in  
+And: The user has a Project 1 list and a Project 2 list  
+And: Project 2 contains a sublist Part 1 and three tasks  
+When: The user navigates to Project 2 and clicks Remove List  
+Then: The System deletes Project 2 and its contents.   
 
+Scenario: User attempts to remove the Upcoming List  
+Given: Pascal Siakam is logged in  
+And: the user has a Project 1 list containing three tasks  
+When: The user navigates to the Upcoming List and clicks Remove List  
+Then: The System tells the user that it cannot remove this list.  
 
 **Feature: Select a List for Display**  
 Scenario: User is selecting a specific list to display
