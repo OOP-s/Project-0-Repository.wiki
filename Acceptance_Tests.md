@@ -222,7 +222,20 @@ Then: Completed sub task is duplicated in task
 **Feature: Complete a Subtask**  
 
 
-**Feature: Adding a List**  
+**Feature: Adding a List**   
+Scenario: The User wants to create a new list  
+Given: Jenna Nurge is logged in  
+And: The user has a Project 1 and Project 2 list  
+And: Project 1 has three task and Project 2 has two sublists  
+When: User select create new list  
+Then: The System asks for a title and then creates the list  
+
+Scenario: The User attempts to create a new list called “Today”   
+Given: Dustin Peak is logged in  
+And: The user has a Project 1 list  
+And: The user has selected to create a new list.  
+When: The user inputs the list title as “Today”  
+Then: The System displays Invalid Title and asks for a different title.   
 
 
 **Feature: Removing a List**  
