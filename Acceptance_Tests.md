@@ -176,20 +176,6 @@ And: Project 1 contain list of all tasks
 When: User selects a task and create a task within  
 Then: System categorize as a sub task  
 
-**Feature: Show Completed Tasks**
-Scenario: User needs the completed tasks to be displayed  
-Given: John Cole is logged in   
-And: Project 1 has two items, and 2 completed tasks  
-When: User selects project 1  
-Then: The completed tasks for that list are displayed    
-
-Scenario: User wants to show completed tasks that has been deleted  
-Given: John Cole is logged in  
-And: Project 1 has two items, and 2 completed tasks, Task 1 and 2  
-And: Task 1 has been deleted   
-When: User selects project 1, Task 1  
-Then: User gets an error message stating that Task 1 doesn't exit  
-
 **Feature: Move Completed Subtask**  
 Scenario: User wants to move completed sub task  
 Given: John Cole is logged in  
