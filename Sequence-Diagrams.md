@@ -1,2 +1,21 @@
 **Adding a Task**  
-**Adding a Label**  
+**Add/Remove a Label**  
+**Reschedule an Overdue Task**  
+**Moving Tasks**  
+**Duplicate a Task**  
+**Mark a Task/Subtask Complete**  
+**Show Completed Tasks**  
+**Move Completed Tasks back to Original List**  
+**Setting Priority of Tasks**  
+**Making a Subtask**  
+**Show Completed Tasks**  
+**Move Completed Subtask**  
+**Duplicate a Subtask**   
+**Adding a List**
+**Removing a List**  
+**Select List for Display**  
+**Creating a Sublist**  
+**Moving a Sublist**  
+**Make a Sublist into a List**  
+**Remove a Sublist**  
+**Admin Password Reset**  
