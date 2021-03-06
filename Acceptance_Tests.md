@@ -131,7 +131,7 @@ When: User selects mark task as complete
 Then: System prompts user that task isn't complete  
 And: System ask user if they would like to mark task as complete anyways  
 
-**Feature: Show Completed Tasks**   
+**Feature: Show Completed Tasks**  
 Scenario: User needs the completed tasks to be displayed  
 Given: John Cole is logged in  
 And: Project 1 has two items, and 2 completed tasks  
