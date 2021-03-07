@@ -4,7 +4,7 @@
 **Moving Tasks**  
 **Duplicate a Task**  
 **Mark a Task/Subtask Complete**  
-![Alternate Image Text](images/'Mark a Task_Subtask Complete Sequence Diagram.png' "Class Diagram")
+![Alternate Image Text](images/MarkTaskComplete.png "Mark a Task/Subtask Complete")
 **Show Completed Tasks**  
 **Move Completed Tasks back to Original List**  
 **Setting Priority of Tasks**  
