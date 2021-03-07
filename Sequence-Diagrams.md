@@ -16,6 +16,7 @@
 **Adding a List**
 **Removing a List**  
 **Select List for Display**  
+![Alternate Image Text](images/DisplayList.png "Select a list for display")
 **Creating a Sublist**  
 **Moving a Sublist**  
 **Make a Sublist into a List**  
