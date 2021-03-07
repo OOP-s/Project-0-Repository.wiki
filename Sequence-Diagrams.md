@@ -6,7 +6,7 @@
 **Mark a Task/Subtask Complete**  
 ![Alternate Image Text](images/MarkTaskComplete.png "Mark a Task/Subtask Complete")
 **Show Completed Tasks**  
-![Alternate Image Text](images/ShowCompletedTasks "ShowCompletedTasks")
+![Alternate Image Text](images/ShowCompletedTasks.png "ShowCompletedTasks")
 **Move Completed Tasks back to Original List**  
 **Setting Priority of Tasks**  
 **Making a Subtask**  
