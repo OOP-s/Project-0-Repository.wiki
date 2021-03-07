@@ -4,6 +4,7 @@
 **Moving Tasks**  
 **Duplicate a Task**  
 **Mark a Task/Subtask Complete**  
+![Alternate Image Text](iC:\Users\maste\Downloads\Mark a Task_Subtask Complete Sequence Diagram "Mark a Task or Subtask as Complete")
 **Show Completed Tasks**  
 **Move Completed Tasks back to Original List**  
 **Setting Priority of Tasks**  
