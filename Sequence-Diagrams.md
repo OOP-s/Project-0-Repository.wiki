@@ -10,7 +10,7 @@
 **Move Completed Tasks back to Original List**  
 **Setting Priority of Tasks**  
 **Making a Subtask**  
-![Alternate Image Text](images/CreateSubList.png "Creates a Sublist")
+![Alternate Image Text](images/CreateSubTask.png "Creates a Subtask")
 **Show Completed Tasks**  
 **Move Completed Subtask**  
 **Duplicate a Subtask**   
@@ -19,6 +19,7 @@
 **Select List for Display**  
 ![Alternate Image Text](images/DisplayList.png "Select a list for display")
 **Creating a Sublist**  
+![Alternate Image Text](images/CreateSubList.png "Creates a Sublist")
 **Moving a Sublist**  
 **Make a Sublist into a List**  
 **Remove a Sublist**  
