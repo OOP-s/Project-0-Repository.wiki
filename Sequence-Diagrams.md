@@ -24,6 +24,6 @@
 ![Alternate Image Text](images/CreateSubList.png "Creates a Sublist")
 **Moving a Sublist**  
 **Make a Sublist into a List**  
-![Alternate Image Text](images/Sublistconvert.png "SublistConvert")
+![Alternate Image Text](images/SublistConvert.png "SublistConvert")
 **Remove a Sublist**  
 **Admin Password Reset**  
