@@ -1,3 +1,6 @@
+**Design Patterns:**
+![Alternate Image Text](images/ImplementationClassDiagram.png "Implementation Class Diagram")  
+
 **Sequence Diagrams:**  
 
 **Adding a Task**  
@@ -23,22 +26,38 @@
 ![Alternate Image Text](images/SubtaskCompleteToOriginal.png "SubtaskCompleteToOginal")
 **Duplicate a Subtask**   
 ![Alternate Image Text](images/SubtaskDuplicate.png "SubtaskDuplicate")
-**Adding a List**
-![](images/SequenceDiagramAddingList "Adding aList ")
+**Adding a List**  
 **Removing a List**  
 **Select List for Display**  
-![Alternate Image Text](images/DisplayList.png "Select a list for display")
+![Alternate Image Text](images/DisplayList.png "Select a list for display")  
 **Creating a Sublist**  
-![Alternate Image Text](images/CreateSubList.png "Creates a Sublist")
+![Alternate Image Text](images/CreateSubList.png "Creates a Sublist")  
 **Moving a Sublist**  
-![](images/SequenceDiagramMoveSublists.png "Moves Sublist")  
+![](images/SequenceDiagramMoveSublists.png "Moves Sublist")   
 **Make a Sublist into a List**  
-![Alternate Image Text](images/SublistConvert.png "SublistConvert")
-**Remove a Sublist**  
-**Admin Password Reset**  
+![Alternate Image Text](images/SublistConvert.png "SublistConvert")  
+**Remove a Sublist**   
+**Admin Password Reset**   
 
+**UI Design**
+![Alternate Image Text](images/AdminPage.png "Admin Page")
 
-**Design Patterns:**
-![Alternate Image Text](images/ImplementationClassDiagram.png "Implementation Class Diagram")
-  
+![Alternate Image Text](images/AdminPopup.png "Admin Popup")
 
+![Alternate Image Text](images/ErrorPopup.png "Error Popup")
+
+![Alternate Image Text](images/LoginScreen.png "Login Screen")
+
+![Alternate Image Text](images/ProjectPopup.png "Project Popup")
+
+![Alternate Image Text](images/Right-ClickMenus.png "Right-Click Menus")
+
+![Alternate Image Text](images/SplashScreen.png "Splash Screen")
+
+![Alternate Image Text](images/SubprojectPopup.png "Subproject Popup")
+
+![Alternate Image Text](images/SubtaskPopup.png "Subtask Popup")
+
+![Alternate Image Text](images/TaskPopup.png "Task Popup")
+
+![Alternate Image Text](images/UserTaskManager.png "User Task Manager")
