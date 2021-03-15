@@ -21,6 +21,7 @@ We consider how we can create four permanent instances of a Project namely the T
 **Show Completed Tasks**  
 ![Alternate Image Text](images/ShowCompletedTasks.png "ShowCompletedTasks")
 **Move Completed Tasks back to Original List**  
+![](images/SequenceDiagramMoveTaskToOriginal.jpg "Moving a task")
 **Setting Priority of Tasks**  
 ![](images/SequenceDiagramSettingPriority.png "SettingPriority" )  
 **Making a Subtask**  
@@ -30,7 +31,9 @@ We consider how we can create four permanent instances of a Project namely the T
 **Duplicate a Subtask**   
 ![Alternate Image Text](images/SubtaskDuplicate.png "SubtaskDuplicate")
 **Adding a List**  
-**Removing a List**  
+![](images/SequenceDiagramAddingList.jpg "Adding a List")
+**Removing a List**
+![](images/SequenceDiagramRemovingList.jpg "Removing a List")  
 **Select List for Display**  
 ![Alternate Image Text](images/DisplayList.png "Select a list for display")  
 **Creating a Sublist**  
@@ -40,7 +43,7 @@ We consider how we can create four permanent instances of a Project namely the T
 **Make a Sublist into a List**  
 ![Alternate Image Text](images/SublistConvert.png "SublistConvert")  
 **Remove a Sublist**   
- 
+
 **Admin Password Reset**   
 
 **UI Design**  
