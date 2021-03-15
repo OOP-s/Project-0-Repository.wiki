@@ -16,7 +16,7 @@
 ![Alternate Image Text](images/ShowCompletedTasks.png "ShowCompletedTasks")
 **Move Completed Tasks back to Original List**  
 **Setting Priority of Tasks**  
-![](images/SequenceDiagramSettingPriority "SettingPriority" )  
+![](images/SequenceDiagramSettingPriority.png "SettingPriority" )  
 **Making a Subtask**  
 ![Alternate Image Text](images/CreateSubTask.png "Creates a Subtask")
 **Move Completed Subtask**  
@@ -31,7 +31,7 @@
 **Creating a Sublist**  
 ![Alternate Image Text](images/CreateSubList.png "Creates a Sublist")
 **Moving a Sublist**  
-![](images/SequenceDiagramMoveSublist.png "Moves Sublist")  
+![](images/SequenceDiagramMoveSublists.png "Moves Sublist")  
 **Make a Sublist into a List**  
 ![Alternate Image Text](images/SublistConvert.png "SublistConvert")
 **Remove a Sublist**  
