@@ -1,10 +1,15 @@
 **Sequence Diagrams:**  
 
 **Adding a Task**  
-**Add/Remove a Label**  
+!(images/AddTaskSequenceDiagram.png "Add Task")
+**Add/Remove a Label**
+!(images/SequenceDiagramAddRemoveLabel.png "Add and Remove Label")  
 **Reschedule an Overdue Task**  
+!(images/SequenceDiagramRescheduleOverdueTasks.png "Reschedule Tasks")
 **Moving Tasks**  
-**Duplicate a Task**  
+!(images/SequenceDiagramMoveTasks.png "Move Task")
+**Duplicate a Task**
+!(images/SequenceDiagramDuplicatingTask.png "Duplicate a Task")  
 **Mark a Task/Subtask Complete**  
 ![Alternate Image Text](images/MarkTaskComplete.png "Mark a Task/Subtask Complete")
 **Show Completed Tasks**  
