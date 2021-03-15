@@ -36,7 +36,8 @@
 ![](images/SequenceDiagramMoveSublists.png "Moves Sublist")   
 **Make a Sublist into a List**  
 ![Alternate Image Text](images/SublistConvert.png "SublistConvert")  
-**Remove a Sublist**   
+**Remove a Sublist** 
+![](images/DeleteSubList.png "Remove a Sublist")  
 **Admin Password Reset**   
 
 **UI Design**
