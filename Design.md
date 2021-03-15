@@ -42,9 +42,16 @@ We consider how we can create four permanent instances of a Project namely the T
 ![](images/SequenceDiagramMoveSublists.png "Moves Sublist")   
 **Make a Sublist into a List**  
 ![Alternate Image Text](images/SublistConvert.png "SublistConvert")  
+<<<<<<< HEAD
+**Remove a Sublist** 
+![](images/DeleteSubList.png "Remove a Sublist")  
+**Admin Password Reset** 
+![](images/AdminChangePassword.png "Change Password")    
+=======
 **Remove a Sublist**   
 
 **Admin Password Reset**   
+>>>>>>> 247bed22e1339a950265888f35fc1d04c33468e4
 
 **UI Design**  
 ![Alternate Image Text](images/AdminPage.png "Admin Page")
