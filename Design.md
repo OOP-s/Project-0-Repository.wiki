@@ -29,3 +29,9 @@
 ![Alternate Image Text](images/SublistConvert.png "SublistConvert")
 **Remove a Sublist**  
 **Admin Password Reset**  
+
+
+**Design Patterns:**
+![Alternate Image Text](images/ImplementationClassDiagram.png "Implementation Class Diagram")
+  
+
