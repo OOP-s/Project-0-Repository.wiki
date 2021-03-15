@@ -38,7 +38,8 @@
 ![Alternate Image Text](images/SublistConvert.png "SublistConvert")  
 **Remove a Sublist** 
 ![](images/DeleteSubList.png "Remove a Sublist")  
-**Admin Password Reset**   
+**Admin Password Reset** 
+![](images/AdminChangePassword.png "Change Password")    
 
 **UI Design**
 ![Alternate Image Text](images/AdminPage.png "Admin Page")
