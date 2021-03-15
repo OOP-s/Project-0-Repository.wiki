@@ -1,4 +1,4 @@
-**Sequence Diagrams**  
+**Sequence Diagrams:**  
 
 **Adding a Task**  
 **Add/Remove a Label**  
